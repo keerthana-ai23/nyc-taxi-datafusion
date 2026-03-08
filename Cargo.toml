@@ -1,0 +1,9 @@
+[package]
+name = "nyc_taxi_datafusion"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+datafusion = "35.0.0"
+tokio = { version = "1", features = ["full"] }
+chrono = "=0.4.31"
